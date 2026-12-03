@@ -1,3 +1,4 @@
+# V 0.4 Ready
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -223,10 +224,12 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Dane klientow, nie wersjonowac (w gicie tylko szkielet)
-Messeges/*
-!Messeges/.gitkeep
+Messages/*
+!Messages/.gitkeep
 Parts/*
 !Parts/.gitkeep
 Invoices/*
 !Invoices/.gitkeep
-App/[0-9][0-9][0-9][0-9][0-9][0-9]/
+Clients/*
+!Clients/README.md
+!Clients/_Template/
